@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"  href="./style.css">
+    <title>Tip Calculator</title>
+</head>
+<body>
+    <div class="container">
+        <h1>TIP CALCULATOR</h1> 
+        <div class="input-group">
+            <label>Bill Amount</label>
+            <input id="bill" type="number" placeholder="Enter Amount">
+        </div>
+        <div class="input-group">
+            <label>Custom Tip</label>
+            <select id="tipInput">
+                <option value="0.05">Fair (5%)</option>
+                <option value="0.1">Good (10%)</option>
+                <option value="0.15">Great (15%)</option>
+                <option value="0.2">Excellent (20%)</option>
+            </select>
+        </div>
+
+        <div class="result">
+           <h2>
+            Tip:
+            <span id="tipAmount"></span>
+           </h2> 
+           <h2>
+            Total Amount:
+            <span id="totalAmount"></span>
+           </h2>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
